@@ -1,0 +1,23 @@
+body {
+    font-family: "Archivo Black", sans-serif;
+
+    
+    color:  rgb(6, 101, 31);
+    margin-left: 50px;
+}
+
+button {
+    border: none;
+    border-radius: 5px;
+    width: 130px;
+    height: 35px;
+    color: rgb(22, 218, 22);
+
+    transition: transform 0.3s;
+
+}
+
+button:hover {
+    transform: scale(1.2);
+}
+
